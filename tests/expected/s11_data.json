@@ -1,0 +1,518 @@
+{
+  "_meta": {
+    "source": "legacy-start (8ffc78e) + .venv",
+    "python": "3.10",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "fixed_time": "2026-12-07T10:00:00",
+    "data": "load_initial_data (bakerydemo.json)"
+  },
+  "s11_01": {
+    "api_total_count": 30,
+    "url_paths": [
+      "/",
+      "/home/",
+      "/home/breads/",
+      "/home/breads/anadama-bread/",
+      "/home/breads/anpan/",
+      "/home/breads/appam-hoppers/",
+      "/home/breads/arepa/",
+      "/home/breads/bagel/",
+      "/home/breads/baguette-french-stick-french-bread/",
+      "/home/breads/bammy/",
+      "/home/breads/bazin/",
+      "/home/breads/bhakri/",
+      "/home/breads/black-bread/",
+      "/home/breads/bolani/",
+      "/home/locations/",
+      "/home/locations/new-york/",
+      "/home/locations/reykjavik/",
+      "/home/locations/london/",
+      "/home/locations/wellington/",
+      "/home/locations/hofn/",
+      "/home/locations/akranes/",
+      "/home/blog/",
+      "/home/blog/wild-yeast/",
+      "/home/blog/bread-circuses/",
+      "/home/blog/icelandic-baking/",
+      "/home/blog/joy-baking-soda/",
+      "/home/blog/sliced-bread/",
+      "/home/blog/desserts-benefits/",
+      "/home/gallery/",
+      "/home/contact-us/",
+      "/home/about/"
+    ]
+  },
+  "s11_02": [
+    [
+      8,
+      "Roberta Johnson",
+      "original_images/roberta_johnson.jpeg",
+      [
+        300,
+        282
+      ]
+    ],
+    [
+      9,
+      "Breads 1",
+      "original_images/breads1.jpg",
+      [
+        1080,
+        831
+      ]
+    ],
+    [
+      10,
+      "Breads 2",
+      "original_images/breads2.jpg",
+      [
+        1080,
+        1151
+      ]
+    ],
+    [
+      11,
+      "Breads 3",
+      "original_images/breads3.jpg",
+      [
+        1080,
+        1080
+      ]
+    ],
+    [
+      12,
+      "Breads 4",
+      "original_images/breads4.jpg",
+      [
+        1080,
+        1240
+      ]
+    ],
+    [
+      14,
+      "Breads 5",
+      "original_images/bread5.jpg",
+      [
+        800,
+        600
+      ]
+    ],
+    [
+      15,
+      "Breads 6",
+      "original_images/bread6.jpg",
+      [
+        1008,
+        756
+      ]
+    ],
+    [
+      21,
+      "Yeast",
+      "original_images/yeast.jpg",
+      [
+        1024,
+        682
+      ]
+    ],
+    [
+      22,
+      "Bedouins",
+      "original_images/Bedouins_making_bread.jpg",
+      [
+        1000,
+        669
+      ]
+    ],
+    [
+      23,
+      "Ølandshvedebrød",
+      "original_images/Olandshvedebrod_6082070226.jpg",
+      [
+        1000,
+        664
+      ]
+    ],
+    [
+      24,
+      "Soda Bread",
+      "original_images/soda_bread.jpg",
+      [
+        733,
+        481
+      ]
+    ],
+    [
+      25,
+      "Sandwich Bread",
+      "original_images/sliced.jpg",
+      [
+        1024,
+        677
+      ]
+    ],
+    [
+      26,
+      "Anadama_bread",
+      "original_images/Anadama_bread_1.jpg",
+      [
+        1200,
+        800
+      ]
+    ],
+    [
+      28,
+      "Appam",
+      "original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG",
+      [
+        1200,
+        541
+      ]
+    ],
+    [
+      29,
+      "Arepa",
+      "original_images/Arepa_asada.JPG",
+      [
+        1200,
+        900
+      ]
+    ],
+    [
+      30,
+      "Bagel",
+      "original_images/Bagel.jpg",
+      [
+        1200,
+        1038
+      ]
+    ],
+    [
+      31,
+      "Baguette",
+      "original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg",
+      [
+        1200,
+        583
+      ]
+    ],
+    [
+      32,
+      "Bammies",
+      "original_images/Bammies.jpg",
+      [
+        1200,
+        1078
+      ]
+    ],
+    [
+      33,
+      "Bazin",
+      "original_images/Bazin.jpg",
+      [
+        1200,
+        900
+      ]
+    ],
+    [
+      34,
+      "Bunanpankatori",
+      "original_images/Bean-jam-bunanpankatori-cityjapan.JPG",
+      [
+        800,
+        640
+      ]
+    ],
+    [
+      35,
+      "Belgian Waffle",
+      "original_images/Belgische_waffeln.jpg",
+      [
+        1200,
+        910
+      ]
+    ],
+    [
+      36,
+      "Afghan Bolani",
+      "original_images/Bolani_Afghan_bread_01.jpg",
+      [
+        1280,
+        960
+      ]
+    ],
+    [
+      37,
+      "Misc Breads",
+      "original_images/Breads_1.jpg",
+      [
+        1200,
+        796
+      ]
+    ],
+    [
+      39,
+      "Rye Bread",
+      "original_images/Sourdough_rye_with_walnuts.jpg",
+      [
+        1200,
+        773
+      ]
+    ],
+    [
+      40,
+      "Bhakri",
+      "original_images/Bhakri_1.jpg",
+      [
+        1200,
+        900
+      ]
+    ],
+    [
+      41,
+      "Sprint Crew",
+      "original_images/sprint_crew.jpg",
+      [
+        1000,
+        750
+      ]
+    ],
+    [
+      42,
+      "Baking Soda",
+      "original_images/bakingsoda.jpg",
+      [
+        1024,
+        678
+      ]
+    ],
+    [
+      43,
+      "Boston Cream Pie",
+      "original_images/bostoncream.jpg",
+      [
+        1024,
+        683
+      ]
+    ],
+    [
+      44,
+      "Image by Ævar Guðmundsson",
+      "original_images/aevar-gudmundsson-selfoss.jpg",
+      [
+        1400,
+        932
+      ]
+    ],
+    [
+      45,
+      "Image by Sverrir Thorolfsson",
+      "original_images/reykjavik-sverrir-thorolfsson.jpg",
+      [
+        992,
+        971
+      ]
+    ],
+    [
+      46,
+      "Glacier descending near Hof",
+      "original_images/hof-cornell-university-filter.jpg",
+      [
+        1200,
+        948
+      ]
+    ],
+    [
+      47,
+      "Old buildings above Vik",
+      "original_images/vik.jpg",
+      [
+        1400,
+        981
+      ]
+    ],
+    [
+      48,
+      "Höfn from above",
+      "original_images/Hofn.jpg",
+      [
+        1200,
+        800
+      ]
+    ],
+    [
+      49,
+      "Akranes",
+      "original_images/Akranes.jpg",
+      [
+        1200,
+        800
+      ]
+    ],
+    [
+      51,
+      "Muddy Waters",
+      "original_images/muddy_waters_hUPkmSW.jpg",
+      [
+        611,
+        672
+      ]
+    ],
+    [
+      52,
+      "Olivia Ava",
+      "original_images/olivia_ava.jpeg",
+      [
+        300,
+        282
+      ]
+    ],
+    [
+      53,
+      "Lightnin' Hopkins",
+      "original_images/lightnin_hopkins.jpg",
+      [
+        150,
+        162
+      ]
+    ]
+  ],
+  "s11_03": 0,
+  "s11_04": {
+    "people": [
+      [
+        "Roberta",
+        "Johnson",
+        "Editorial Manager"
+      ],
+      [
+        "Olivia",
+        "Ava",
+        "Director"
+      ],
+      [
+        "Lightnin'",
+        "Hopkins",
+        "Designer"
+      ],
+      [
+        "Muddy",
+        "Waters",
+        "Assistant Editor"
+      ]
+    ],
+    "footer": [
+      "<p>Copyright <b>The Wagtail Bakery</b>, 2019. All rights reserved.<br/><i>\"If you read a lot you're well read / If you eat a lot you're well bread.\"</i></p>"
+    ],
+    "countries": [
+      "Egypt",
+      "Slovenia",
+      "United States (New England)",
+      "Japan",
+      "India (Kerala)\nSri Lanka",
+      "South America (Northern)",
+      "China (Northwestern Yunnan, Naxi people)",
+      "Polish/Ashkenazi Jewish",
+      "France",
+      "Tibet (Central)",
+      "Jamaica",
+      "Scandinavia",
+      "United Kingdom (Scotland)",
+      "United Kingdom (Wales)",
+      "Iran\nAfghanistan (northwestern)",
+      "Ireland",
+      "Italy",
+      "Libya",
+      "Turkey",
+      "North America",
+      "India\nPakistan",
+      "Poland",
+      "China",
+      "Afghanistan",
+      "Portugal (Madeira)"
+    ],
+    "bread_types": [
+      "asdf",
+      "Flatbread",
+      "Buckwheat bread",
+      "Yeast bread",
+      "Sweet bun",
+      "Varies widely",
+      "Cornbread",
+      "Various thick, round breads",
+      "Sweet bread",
+      "Fruit bread",
+      "Unleavened bread",
+      "Quick or yeast bread",
+      "Waffle",
+      "Unleavened Flatbread",
+      "Yeast bread or unleavened",
+      "Rye bread",
+      "Bun",
+      "Pancake"
+    ],
+    "ingredients": [
+      "Yeast",
+      "Flour",
+      "Water",
+      "Cinnamon",
+      "Salt"
+    ]
+  },
+  "s11_05": {
+    "posts": {
+      "bread-circuses": [
+        "fire",
+        "yeast"
+      ],
+      "desserts-benefits": [
+        "dessert"
+      ],
+      "icelandic-baking": [
+        "fermentation",
+        "grain"
+      ],
+      "joy-baking-soda": [
+        "grain",
+        "soda",
+        "yeast"
+      ],
+      "sliced-bread": [
+        "baking",
+        "sandwich"
+      ],
+      "wild-yeast": [
+        "fermentation",
+        "yeast"
+      ]
+    },
+    "distinct_tags": [
+      "baking",
+      "dessert",
+      "fermentation",
+      "fire",
+      "grain",
+      "sandwich",
+      "soda",
+      "yeast"
+    ]
+  },
+  "s11_06": [
+    {
+      "body": "Love what you guys are doing with the site so far.",
+      "purpose": "Feedback",
+      "subject": "What's up?",
+      "your_email": "shacker@birdhouse.org",
+      "your_name": "Scot Hacker"
+    }
+  ],
+  "s11_07": [
+    [
+      "127.0.0.1",
+      8000,
+      true,
+      "/home/"
+    ]
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "_meta": {
+    "source": "legacy-start (8ffc78e) + .venv",
+    "python": "3.10",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "fixed_time": "2026-12-07T10:00:00",
+    "data": "load_initial_data (bakerydemo.json)"
+  },
+  "s9_01": {
+    "status": 404,
+    "title": "Wagtail demo bakery",
+    "main": "Page not found Sorry, this page could not be found.",
+    "menu": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ]
+  },
+  "s9_02": {
+    "title": "Internal server error",
+    "text": "Internal server error Sorry, there seems to be an error. Please try again soon.",
+    "links": []
+  },
+  "s9_03": {
+    "/old-breads": [
+      301,
+      "/old-breads/"
+    ],
+    "/old-breads/": [
+      301,
+      "/breads/"
+    ],
+    "/old-site": [
+      301,
+      "/old-site/"
+    ],
+    "/old-site/": [
+      302,
+      "https://wagtail.org/"
+    ]
+  },
+  "s9_04": {
+    "/": {
+      "img": [
+        [
+          200,
+          200
+        ],
+        [
+          180,
+          140
+        ],
+        [
+          180,
+          140
+        ],
+        [
+          180,
+          140
+        ],
+        [
+          180,
+          140
+        ],
+        [
+          430,
+          210
+        ],
+        [
+          430,
+          210
+        ],
+        [
+          430,
+          210
+        ],
+        [
+          430,
+          254
+        ],
+        [
+          430,
+          254
+        ],
+        [
+          430,
+          254
+        ],
+        [
+          430,
+          254
+        ],
+        [
+          430,
+          254
+        ],
+        [
+          430,
+          254
+        ]
+      ],
+      "background": [
+        [
+          1080,
+          339
+        ]
+      ]
+    },
+    "/blog/": {
+      "img": [
+        [
+          850,
+          450
+        ],
+        [
+          850,
+          450
+        ],
+        [
+          850,
+          450
+        ],
+        [
+          850,
+          450
+        ],
+        [
+          850,
+          450
+        ],
+        [
+          850,
+          450
+        ]
+      ],
+      "background": []
+    },
+    "/blog/wild-yeast/": {
+      "img": [
+        [
+          50,
+          50
+        ],
+        [
+          600,
+          600
+        ]
+      ],
+      "background": [
+        [
+          1024,
+          320
+        ]
+      ]
+    },
+    "/breads/": {
+      "img": [
+        [
+          180,
+          180
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          180,
+          180
+        ]
+      ],
+      "background": []
+    },
+    "/breads/anpan/": {
+      "img": [
+        [
+          500,
+          400
+        ],
+        [
+          500,
+          400
+        ]
+      ],
+      "background": []
+    },
+    "/locations/": {
+      "img": [
+        [
+          660,
+          270
+        ],
+        [
+          660,
+          270
+        ],
+        [
+          660,
+          270
+        ],
+        [
+          660,
+          270
+        ],
+        [
+          660,
+          270
+        ],
+        [
+          660,
+          270
+        ]
+      ],
+      "background": []
+    },
+    "/locations/reykjavik/": {
+      "img": [],
+      "background": [
+        [
+          992,
+          311
+        ]
+      ]
+    },
+    "/gallery/": {
+      "img": [
+        [
+          285,
+          200
+        ],
+        [
+          285,
+          200
+        ],
+        [
+          285,
+          200
+        ],
+        [
+          285,
+          200
+        ],
+        [
+          285,
+          200
+        ],
+        [
+          285,
+          200
+        ],
+        [
+          285,
+          200
+        ],
+        [
+          285,
+          200
+        ],
+        [
+          285,
+          200
+        ],
+        [
+          285,
+          200
+        ],
+        [
+          285,
+          200
+        ]
+      ],
+      "background": [
+        [
+          1000,
+          314
+        ]
+      ]
+    },
+    "/about/": {
+      "img": [
+        [
+          500,
+          375
+        ]
+      ],
+      "background": []
+    },
+    "/contact-us/": {
+      "img": [],
+      "background": []
+    }
+  },
+  "s9_05": {
+    "DEBUG=False": {
+      "/favicon.ico": [
+        404,
+        null,
+        "Page not found"
+      ],
+      "/test404/": [
+        404,
+        null,
+        "Page not found"
+      ],
+      "/test500/": [
+        404,
+        null,
+        "Page not found"
+      ],
+      "/media/<이미지 8 원본>": [
+        404,
+        null,
+        "Page not found"
+      ]
+    },
+    "DEBUG=True": {
+      "/favicon.ico": [
+        302,
+        "/static/img/bread-favicon.ico",
+        null
+      ],
+      "/test404/": [
+        200,
+        null,
+        "Page not found"
+      ],
+      "/test500/": [
+        200,
+        null,
+        "Internal server error"
+      ],
+      "/media/<이미지 8 원본>": [
+        200,
+        null,
+        null
+      ]
+    }
+  }
+}

@@ -34,7 +34,7 @@ def main():
                               "requirements", "requirements.txt"]).returncode
     if changed:
         sys.exit(f"멈춤: 앱 코드가 {ORIGINAL['tag']} 와 다르다(git diff {ORIGINAL['tag']} -- bakerydemo)")
-    commit = subprocess.run(["git", "rev-parse", "--short", ORIGINAL["tag"]], capture_output=True,
+    commit = subprocess.run(["git", "rev-parse", "--short", ORIGINAL["tag"] + "^{commit}"], capture_output=True,
                             text=True).stdout.strip()
 
     from django.test.runner import DiscoverRunner

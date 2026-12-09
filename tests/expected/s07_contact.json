@@ -1,0 +1,167 @@
+{
+  "_meta": {
+    "source": "legacy-start (8ffc78e) + .venv",
+    "python": "3.10",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "fixed_time": "2026-12-07T10:00:00",
+    "data": "load_initial_data (bakerydemo.json)"
+  },
+  "s7_01": {
+    "form": {
+      "fields": [
+        {
+          "label": "Subject",
+          "required_mark": "*",
+          "help": null,
+          "control": "input",
+          "type": "text",
+          "name": "subject",
+          "required": true,
+          "options": [],
+          "value": null
+        },
+        {
+          "label": "Your Name",
+          "required_mark": "*",
+          "help": null,
+          "control": "input",
+          "type": "text",
+          "name": "your_name",
+          "required": true,
+          "options": [],
+          "value": null
+        },
+        {
+          "label": "Your Email",
+          "required_mark": "*",
+          "help": null,
+          "control": "input",
+          "type": "email",
+          "name": "your_email",
+          "required": true,
+          "options": [],
+          "value": "you@example.com"
+        },
+        {
+          "label": "Purpose",
+          "required_mark": "*",
+          "help": null,
+          "control": "select",
+          "type": null,
+          "name": "purpose",
+          "required": false,
+          "options": [
+            "Comment",
+            "Question",
+            "Feedback"
+          ],
+          "value": null
+        },
+        {
+          "label": "Body",
+          "required_mark": "*",
+          "help": "What's on your mind?",
+          "control": "textarea",
+          "type": null,
+          "name": "body",
+          "required": true,
+          "options": [],
+          "value": null
+        }
+      ],
+      "csrf": true,
+      "submit": [
+        "submit"
+      ],
+      "method": "POST",
+      "action": "/contact-us/"
+    },
+    "text_above_form": "Contact Us",
+    "hero": []
+  },
+  "s7_02": {
+    "labels": [
+      "Subject",
+      "Your Name",
+      "Your Email",
+      "Purpose",
+      "Body"
+    ],
+    "controls": [
+      [
+        "input",
+        "text"
+      ],
+      [
+        "input",
+        "text"
+      ],
+      [
+        "input",
+        "email"
+      ],
+      [
+        "select",
+        null
+      ],
+      [
+        "textarea",
+        null
+      ]
+    ],
+    "bad_email_shows_thanks": false,
+    "bad_email_saved": 1
+  },
+  "s7_03": "Contact Us Thanks! We've received your message and will get back to you shortly.",
+  "s7_04": {
+    "status": 200,
+    "redirect": null
+  },
+  "s7_05": {
+    "saved_before": 1,
+    "saved_after": 2,
+    "mails": 1
+  },
+  "s7_06": {
+    "to": [
+      "us@example.com"
+    ],
+    "from": "you@example.com",
+    "subject": "Contact message from Wagtail Demo site",
+    "body_lines": [
+      "Subject: Hello",
+      "Your Name: Kim",
+      "Your Email: kim@example.com",
+      "Purpose: Question",
+      "Body: Do you sell rye?"
+    ]
+  },
+  "s7_07": {
+    "body": "Do you sell rye?",
+    "purpose": "Question",
+    "subject": "Hello",
+    "your_email": "kim@example.com",
+    "your_name": "Kim"
+  },
+  "s7_08": {
+    "빈 제목": {
+      "alerts": [
+        "This field is required."
+      ],
+      "form_again": true
+    },
+    "빈 이름": {
+      "alerts": [],
+      "form_again": true
+    },
+    "잘못된 이메일": {
+      "alerts": [],
+      "form_again": true
+    },
+    "빈 본문": {
+      "alerts": [],
+      "form_again": true
+    }
+  }
+}

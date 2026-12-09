@@ -1,0 +1,600 @@
+{
+  "_meta": {
+    "source": "legacy-start (8ffc78e) + .venv",
+    "python": "3.10",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "fixed_time": "2026-12-07T10:00:00",
+    "data": "load_initial_data (bakerydemo.json)"
+  },
+  "s5_01": {
+    "h1": "Locations",
+    "intro": "You can find our fine bakeries in friendly cities all over the world."
+  },
+  "s5_02": {
+    "text": "Locations You can find our fine bakeries in friendly cities all over the world. Akranes Skagabraut 43, 300 Akranes, Iceland Map Hof Hof 2, Lækjarhús, 785 Öræfi, Iceland Map Höfn Hafnarbraut, 780 Höfn í Hornafirði, Iceland Map Reykjavik Laugavegur 36, 101 Reykjavík, Iceland Map Selfoss Eyravegur, 800 Selfoss, Iceland Map Vik Klettsvegi 1, 870 Vík, Iceland Map",
+    "links": [
+      [
+        "Akranes",
+        "/locations/akranes/"
+      ],
+      [
+        "Map",
+        "https://google.com/maps/?q=64.3214253,-22.0674947"
+      ],
+      [
+        "Hof",
+        "/locations/new-york/"
+      ],
+      [
+        "Map",
+        "https://google.com/maps/?q=63.9095213,-16.7093877"
+      ],
+      [
+        "Höfn",
+        "/locations/hofn/"
+      ],
+      [
+        "Map",
+        "https://google.com/maps/?q=64.2518583,-15.2037097"
+      ],
+      [
+        "Reykjavik",
+        "/locations/reykjavik/"
+      ],
+      [
+        "Map",
+        "https://google.com/maps/?q=64.144018, -21.950953"
+      ],
+      [
+        "Selfoss",
+        "/locations/wellington/"
+      ],
+      [
+        "Map",
+        "https://google.com/maps/?q=63.9375899, -21.0419085"
+      ],
+      [
+        "Vik",
+        "/locations/london/"
+      ],
+      [
+        "Map",
+        "https://google.com/maps/?q=63.419061,-19.0064982"
+      ]
+    ],
+    "images": [
+      [
+        660,
+        270
+      ],
+      [
+        660,
+        270
+      ],
+      [
+        660,
+        270
+      ],
+      [
+        660,
+        270
+      ],
+      [
+        660,
+        270
+      ],
+      [
+        660,
+        270
+      ]
+    ]
+  },
+  "s5_03": {
+    "/locations/akranes/": {
+      "title": "Akranes",
+      "background": [
+        [
+          1200,
+          376
+        ]
+      ],
+      "status_mon_10": "This location is currently open",
+      "status_sun_23": "Sorry, this location is currently closed"
+    },
+    "/locations/new-york/": {
+      "title": "Hof",
+      "background": [
+        [
+          1200,
+          375
+        ]
+      ],
+      "status_mon_10": "This location is currently open",
+      "status_sun_23": "Sorry, this location is currently closed"
+    },
+    "/locations/hofn/": {
+      "title": "Höfn",
+      "background": [
+        [
+          1200,
+          376
+        ]
+      ],
+      "status_mon_10": "This location is currently open",
+      "status_sun_23": "Sorry, this location is currently closed"
+    },
+    "/locations/reykjavik/": {
+      "title": "Reykjavik",
+      "background": [
+        [
+          992,
+          311
+        ]
+      ],
+      "status_mon_10": "This location is currently open",
+      "status_sun_23": "Sorry, this location is currently closed"
+    },
+    "/locations/wellington/": {
+      "title": "Selfoss",
+      "background": [
+        [
+          1400,
+          438
+        ]
+      ],
+      "status_mon_10": "This location is currently open",
+      "status_sun_23": "Sorry, this location is currently closed"
+    },
+    "/locations/london/": {
+      "title": "Vik",
+      "background": [
+        [
+          1400,
+          439
+        ]
+      ],
+      "status_mon_10": "This location is currently open",
+      "status_sun_23": "Sorry, this location is currently closed"
+    }
+  },
+  "s5_04": {
+    "/locations/akranes/": [
+      "MON : 9 a.m. - 6 p.m.",
+      "TUES : 9 a.m. - 8 p.m.",
+      "WED : 6 a.m. - 6 p.m.",
+      "THUR : 9 a.m. - 10 p.m.",
+      "FRI : 9 a.m. - 6 p.m.",
+      "SAT : 9 a.m. - 1 p.m.",
+      "SUN : Closed"
+    ],
+    "/locations/new-york/": [
+      "MON : 8 a.m. - 6 p.m.",
+      "TUES : 8 a.m. - 8 p.m.",
+      "WED : 8 a.m. - 8 p.m.",
+      "THUR : 8 a.m. - 5 p.m.",
+      "FRI : 8 a.m. - 5 p.m.",
+      "SAT : Closed",
+      "SUN : Closed"
+    ],
+    "/locations/hofn/": [
+      "MON : 9 a.m. - 6 p.m.",
+      "TUES : 9 a.m. - 8 p.m.",
+      "WED : 6 a.m. - 6 p.m.",
+      "THUR : 9 a.m. - 10 p.m.",
+      "FRI : 9 a.m. - 6 p.m.",
+      "SAT : 9 a.m. - 1 p.m.",
+      "SUN : Closed"
+    ],
+    "/locations/reykjavik/": [
+      "MON : 9 a.m. - 6 p.m.",
+      "TUES : 9 a.m. - 8 p.m.",
+      "WED : 6 a.m. - 6 p.m.",
+      "THUR : 9 a.m. - 10 p.m.",
+      "FRI : 9 a.m. - 6 p.m.",
+      "SAT : 9 a.m. - 1 p.m.",
+      "SUN : Closed"
+    ],
+    "/locations/wellington/": [
+      "MON : 8 a.m. - 6 p.m.",
+      "TUES : Closed",
+      "WED : 9 a.m. - 6 p.m.",
+      "THUR : 9 a.m. - 6 p.m.",
+      "FRI : 9 a.m. - 6 p.m.",
+      "SAT : 7 a.m. - 1 p.m.",
+      "SUN : Closed"
+    ],
+    "/locations/london/": [
+      "MON : 6 a.m. - 8 p.m.",
+      "TUES : 5 a.m. - 9 p.m.",
+      "WED : 8 a.m. - 6 p.m.",
+      "THUR : 7 a.m. - 7 p.m.",
+      "FRI : Closed",
+      "SAT : 7 a.m. - 7 p.m.",
+      "SUN : 9 a.m. - noon"
+    ]
+  },
+  "s5_05": {
+    "/locations/akranes/": [
+      [
+        "openingHours",
+        "MON: 09:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "TUES: 09:00 - 20:00 UTC"
+      ],
+      [
+        "openingHours",
+        "WED: 06:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "THUR: 09:00 - 22:00 UTC"
+      ],
+      [
+        "openingHours",
+        "FRI: 09:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "SAT: 09:00 - 13:00 UTC"
+      ],
+      [
+        "openingHours",
+        "SUN: -- - -- UTC"
+      ]
+    ],
+    "/locations/new-york/": [
+      [
+        "openingHours",
+        "MON: 08:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "TUES: 08:00 - 20:00 UTC"
+      ],
+      [
+        "openingHours",
+        "WED: 08:00 - 20:00 UTC"
+      ],
+      [
+        "openingHours",
+        "THUR: 08:00 - 17:00 UTC"
+      ],
+      [
+        "openingHours",
+        "FRI: 08:00 - 17:00 UTC"
+      ],
+      [
+        "openingHours",
+        "SAT: -- - -- UTC"
+      ],
+      [
+        "openingHours",
+        "SUN: -- - -- UTC"
+      ]
+    ],
+    "/locations/hofn/": [
+      [
+        "openingHours",
+        "MON: 09:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "TUES: 09:00 - 20:00 UTC"
+      ],
+      [
+        "openingHours",
+        "WED: 06:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "THUR: 09:00 - 22:00 UTC"
+      ],
+      [
+        "openingHours",
+        "FRI: 09:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "SAT: 09:00 - 13:00 UTC"
+      ],
+      [
+        "openingHours",
+        "SUN: -- - -- UTC"
+      ]
+    ],
+    "/locations/reykjavik/": [
+      [
+        "openingHours",
+        "MON: 09:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "TUES: 09:00 - 20:00 UTC"
+      ],
+      [
+        "openingHours",
+        "WED: 06:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "THUR: 09:00 - 22:00 UTC"
+      ],
+      [
+        "openingHours",
+        "FRI: 09:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "SAT: 09:00 - 13:00 UTC"
+      ],
+      [
+        "openingHours",
+        "SUN: -- - -- UTC"
+      ]
+    ],
+    "/locations/wellington/": [
+      [
+        "openingHours",
+        "MON: 08:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "TUES: -- - -- UTC"
+      ],
+      [
+        "openingHours",
+        "WED: 09:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "THUR: 09:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "FRI: 09:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "SAT: 07:00 - 13:00 UTC"
+      ],
+      [
+        "openingHours",
+        "SUN: -- - -- UTC"
+      ]
+    ],
+    "/locations/london/": [
+      [
+        "openingHours",
+        "MON: 06:00 - 20:00 UTC"
+      ],
+      [
+        "openingHours",
+        "TUES: 05:00 - 21:00 UTC"
+      ],
+      [
+        "openingHours",
+        "WED: 08:00 - 18:00 UTC"
+      ],
+      [
+        "openingHours",
+        "THUR: 07:00 - 19:00 UTC"
+      ],
+      [
+        "openingHours",
+        "FRI: -- - -- UTC"
+      ],
+      [
+        "openingHours",
+        "SAT: 07:00 - 19:00 UTC"
+      ],
+      [
+        "openingHours",
+        "SUN: 09:00 - 12:00 UTC"
+      ]
+    ]
+  },
+  "s5_06": {
+    "/locations/akranes/": {
+      "address_lines": [
+        "Skagabraut 43,",
+        "300 Akranes,",
+        "Iceland"
+      ],
+      "body": "Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake. Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake.",
+      "map": {
+        "lat": [
+          "64.3214253",
+          "64.3214253"
+        ],
+        "lng": [
+          "-22.0674947",
+          "-22.0674947"
+        ],
+        "zoom": [
+          "15"
+        ],
+        "marker_title": [
+          "Akranes"
+        ],
+        "map_box": true
+      }
+    },
+    "/locations/new-york/": {
+      "address_lines": [
+        "Hof 2,",
+        "Lækjarhús,",
+        "785 Öræfi,",
+        "Iceland"
+      ],
+      "body": "Chocolate bar I love marzipan chupa chups soufflé chocolate bar. Biscuit caramels lollipop cookie. Macaroon I love tart pudding topping I love. Jujubes macaroon gummies pudding icing cake pastry. Candy canes candy chocolate cake I love chocolate carrot cake halvah. I love croissant I love donut. Chocolate sweet chocolate cake cotton candy soufflé caramels pie tiramisu I love. Lemon drops topping caramels. Pudding candy cotton candy gingerbread jelly beans jelly-o tiramisu cotton candy soufflé. Cake bear claw cupcake pastry gummi bears cake. Never say no to more Muffin wafer chocolate cake bonbon icing chupa chups cupcake. Pudding dragée soufflé icing caramels chupa chups sweet muffin. Pastry fruitcake pastry dessert chupa chups. Sugar plum wafer chupa chups tootsie roll candy chocolate bar soufflé sesame snaps jelly-o. Dessert macaroon jelly fruitcake jujubes marshmallow cake. Gummies soufflé cotton candy candy pastry powder topping muffin cotton candy. I love jelly beans I love I love chocolate cake fruitcake oat cake dragée dessert. Chupa chups marzipan pie caramels cotton candy jelly-o. Pie sweet cake soufflé apple pie cake. Chocolate cake chupa chups bear claw cotton candy. I love marshmallow chocolate sweet I love. Dragée donut cotton candy jujubes ice cream. Marshmallow gummies gingerbread marzipan. Caramels tootsie roll cake. Macaroon chocolate liquorice ice cream. Candy biscuit chupa chups chocolate cake cake danish. Sesame snaps I love macaroon cupcake bear claw chocolate cake I love candy canes.",
+      "map": {
+        "lat": [
+          "63.9095213",
+          "63.9095213"
+        ],
+        "lng": [
+          "-16.7093877",
+          "-16.7093877"
+        ],
+        "zoom": [
+          "15"
+        ],
+        "marker_title": [
+          "Hof"
+        ],
+        "map_box": true
+      }
+    },
+    "/locations/hofn/": {
+      "address_lines": [
+        "Hafnarbraut,",
+        "780 Höfn í Hornafirði,",
+        "Iceland"
+      ],
+      "body": "Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake. Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake.",
+      "map": {
+        "lat": [
+          "64.2518583",
+          "64.2518583"
+        ],
+        "lng": [
+          "-15.2037097",
+          "-15.2037097"
+        ],
+        "zoom": [
+          "15"
+        ],
+        "marker_title": [
+          "Höfn"
+        ],
+        "map_box": true
+      }
+    },
+    "/locations/reykjavik/": {
+      "address_lines": [
+        "Laugavegur 36,",
+        "101 Reykjavík,",
+        "Iceland"
+      ],
+      "body": "Gingerbread jujubes pudding lollipop cake sweet pudding biscuit. Dessert sweet roll gummies. Pudding jujubes powder macaroon. Lollipop sweet roll jelly-o tiramisu chupa chups marzipan tart cookie. Macaroon tootsie roll lemon drops. Fruitcake macaroon liquorice bonbon chocolate bar caramels donut pastry. Wafer candy canes jujubes powder gummi bears candy canes biscuit pastry oat cake. Halvah pastry lemon drops gummi bears lemon drops powder. Tart lollipop bonbon apple pie sugar plum gummies cake. Soufflé sweet roll caramels toffee. Ice cream cotton candy jelly-o sweet roll sugar plum dessert chupa chups. Dragée ice cream chocolate cake candy canes sugar plum pudding cheesecake. Tart jelly beans liquorice ice cream gummi bears lollipop tiramisu. Ice cream pie sweet roll liquorice. Tiramisu jujubes lollipop chocolate tiramisu. Cotton candy jelly cake lemon drops lollipop. Tootsie roll chocolate bar jelly-o cookie wafer cookie toffee pastry. Sugar plum chocolate bar jelly beans gummies jujubes sweet chocolate cake.",
+      "map": {
+        "lat": [
+          "64.144018",
+          "64.144018"
+        ],
+        "lng": [
+          "-21.950953",
+          "-21.950953"
+        ],
+        "zoom": [
+          "15"
+        ],
+        "marker_title": [
+          "Reykjavik"
+        ],
+        "map_box": true
+      }
+    },
+    "/locations/wellington/": {
+      "address_lines": [
+        "Eyravegur,",
+        "800 Selfoss,",
+        "Iceland"
+      ],
+      "body": "Jelly-o marzipan fruitcake. Candy marshmallow candy canes macaroon marshmallow marshmallow sesame snaps. Cookie croissant wafer jelly beans. Bonbon sesame snaps danish chocolate bar. Pudding marzipan tootsie roll lollipop sesame snaps soufflé fruitcake. Tootsie roll jujubes cookie chocolate topping cupcake. Pudding cake gummies chupa chups jelly beans gingerbread sesame snaps gummi bears gummies. Chocolate chupa chups jelly candy canes carrot cake croissant ice cream. Bonbon sugar plum jelly beans cake tiramisu. Carrot cake gummies carrot cake macaroon wafer cake cupcake. Jelly-o candy canes macaroon chocolate cake cheesecake cake lollipop cookie. Halvah candy topping sugar plum topping sesame snaps cotton candy topping. Sesame snaps brownie chocolate cake. Lemon drops sweet roll cookie dragée chocolate bar sugar plum jelly-o. Liquorice toffee jujubes chocolate cake cheesecake biscuit. Marshmallow chocolate bar oat cake wafer soufflé brownie fruitcake. Oat cake icing cheesecake liquorice caramels. An awesome heading Brownie marzipan marshmallow tart pudding carrot cake. Cheesecake jelly beans gingerbread lollipop. Marshmallow tiramisu jelly beans apple pie gingerbread candy bonbon carrot cake. Pastry candy gummies danish pudding topping. Tart jelly-o chocolate wafer pastry brownie chocolate bar oat cake. Cookie sugar plum liquorice jelly beans. Sweet jujubes candy canes sweet chocolate chocolate cookie chocolate cookie. Cookie pudding toffee tart.",
+      "map": {
+        "lat": [
+          "63.9375899",
+          "63.9375899"
+        ],
+        "lng": [
+          "-21.0419085",
+          "-21.0419085"
+        ],
+        "zoom": [
+          "15"
+        ],
+        "marker_title": [
+          "Selfoss"
+        ],
+        "map_box": true
+      }
+    },
+    "/locations/london/": {
+      "address_lines": [
+        "Klettsvegi 1,",
+        "870 Vík,",
+        "Iceland"
+      ],
+      "body": "Cupcake ipsum dolor sit. Amet cake bear claw cheesecake marshmallow donut topping. Bonbon tootsie roll tiramisu dragée. Sweet macaroon gummies tootsie roll toffee cupcake jujubes gingerbread. Chocolate bar cupcake danish muffin donut cookie soufflé carrot cake. Cake cake macaroon muffin sesame snaps marzipan apple pie cheesecake. Now with sugar Chocolate caramels cupcake jelly beans icing gummi bears fruitcake gingerbread. Cupcake dragée tootsie roll cheesecake chocolate. Jelly lemon drops lemon drops chocolate. Sesame snaps chocolate bar cheesecake tiramisu gummi bears sweet sesame snaps wafer. Pie cake macaroon sugar plum toffee icing. Bonbon sweet roll cupcake sesame snaps toffee candy fruitcake. Cupcake cupcake soufflé jelly beans chocolate cake lemon drops. Dessert chocolate bar cotton candy. Pastry icing oat cake wafer. Marshmallow topping gummies cotton candy cake gingerbread. Donut macaroon carrot cake. Pie candy canes cupcake powder marzipan. Sweet oat cake jelly beans apple pie ice cream. Brownie caramels chupa chups marzipan. Biscuit biscuit croissant fruitcake pastry pastry.",
+      "map": {
+        "lat": [
+          "63.419061",
+          "63.419061"
+        ],
+        "lng": [
+          "-19.0064982",
+          "-19.0064982"
+        ],
+        "zoom": [
+          "15"
+        ],
+        "marker_title": [
+          "Vik"
+        ],
+        "map_box": true
+      }
+    }
+  },
+  "s5_07": {
+    "mon_10": {
+      "/locations/akranes/": "This location is currently open",
+      "/locations/new-york/": "This location is currently open",
+      "/locations/hofn/": "This location is currently open",
+      "/locations/reykjavik/": "This location is currently open",
+      "/locations/wellington/": "This location is currently open",
+      "/locations/london/": "This location is currently open"
+    },
+    "tue_10": {
+      "/locations/akranes/": "Sorry, this location is currently closed",
+      "/locations/new-york/": "Sorry, this location is currently closed",
+      "/locations/hofn/": "Sorry, this location is currently closed",
+      "/locations/reykjavik/": "Sorry, this location is currently closed",
+      "/locations/wellington/": "Sorry, this location is currently closed",
+      "/locations/london/": "Sorry, this location is currently closed"
+    },
+    "thu_10": {
+      "/locations/akranes/": "Sorry, this location is currently closed",
+      "/locations/new-york/": "Sorry, this location is currently closed",
+      "/locations/hofn/": "Sorry, this location is currently closed",
+      "/locations/reykjavik/": "Sorry, this location is currently closed",
+      "/locations/wellington/": "Sorry, this location is currently closed",
+      "/locations/london/": "Sorry, this location is currently closed"
+    },
+    "sun_10": {
+      "/locations/akranes/": "Sorry, this location is currently closed",
+      "/locations/new-york/": "Sorry, this location is currently closed",
+      "/locations/hofn/": "Sorry, this location is currently closed",
+      "/locations/reykjavik/": "Sorry, this location is currently closed",
+      "/locations/wellington/": "Sorry, this location is currently closed",
+      "/locations/london/": "This location is currently open"
+    },
+    "sun_23": {
+      "/locations/akranes/": "Sorry, this location is currently closed",
+      "/locations/new-york/": "Sorry, this location is currently closed",
+      "/locations/hofn/": "Sorry, this location is currently closed",
+      "/locations/reykjavik/": "Sorry, this location is currently closed",
+      "/locations/wellington/": "Sorry, this location is currently closed",
+      "/locations/london/": "Sorry, this location is currently closed"
+    },
+    "mon_10_vik_closed_checked": {
+      "/locations/london/": "This location is currently open",
+      "hours": [
+        "MON : Closed"
+      ]
+    }
+  }
+}

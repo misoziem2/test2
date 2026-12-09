@@ -1,0 +1,219 @@
+{
+  "_meta": {
+    "source": "legacy-start (8ffc78e) + .venv",
+    "python": "3.10",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "fixed_time": "2026-12-07T10:00:00",
+    "data": "load_initial_data (bakerydemo.json)"
+  },
+  "s2_01": {
+    "text": "Welcome to the Wagtail Bakery! A sample site designed to demonstrate the capabilities of the Wagtail Content Management System. Learn more about Wagtail",
+    "links": [
+      [
+        "Learn more about Wagtail",
+        "/about/"
+      ]
+    ],
+    "background": [
+      [
+        1080,
+        339
+      ]
+    ]
+  },
+  "s2_02": {
+    "text": "Our most excellent bread There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+    "images": [
+      [
+        200,
+        200
+      ]
+    ]
+  },
+  "s2_03": {
+    "text": "Breads",
+    "href": null,
+    "attrs": [
+      "id",
+      "linktype"
+    ]
+  },
+  "s2_04": {
+    "links": [
+      [
+        "",
+        "/breads/anadama-bread/"
+      ],
+      [
+        "Anadama",
+        "/breads/anadama-bread/"
+      ],
+      [
+        "",
+        "/breads/anpan/"
+      ],
+      [
+        "Anpan",
+        "/breads/anpan/"
+      ],
+      [
+        "",
+        "/breads/appam-hoppers/"
+      ],
+      [
+        "Appam",
+        "/breads/appam-hoppers/"
+      ],
+      [
+        "",
+        "/breads/arepa/"
+      ],
+      [
+        "Arepa",
+        "/breads/arepa/"
+      ]
+    ],
+    "images": [
+      [
+        180,
+        140
+      ],
+      [
+        180,
+        140
+      ],
+      [
+        180,
+        140
+      ],
+      [
+        180,
+        140
+      ]
+    ]
+  },
+  "s2_05": {
+    "text": "Bread is a staple food prepared from a dough of flour and water , usually by baking . Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture . Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing.",
+    "images": []
+  },
+  "s2_06": {
+    "text": "Hof Pie gingerbread cake caramels chocolate cake tiramisu wafer. Gummi bears chupa chups chocolate. Topping chupa … Reykjavik Ice cream pie tiramisu carrot cake pie macaroon brownie wafer. Cupcake cookie cotton candy jelly-o … Vik Chocolate bar tiramisu toffee. Topping pie powder candy canes jujubes liquorice. Apple pie muffin marshmallow …",
+    "links": [
+      [
+        "",
+        "/locations/new-york/"
+      ],
+      [
+        "Hof",
+        "/locations/new-york/"
+      ],
+      [
+        "",
+        "/locations/reykjavik/"
+      ],
+      [
+        "Reykjavik",
+        "/locations/reykjavik/"
+      ],
+      [
+        "",
+        "/locations/london/"
+      ],
+      [
+        "Vik",
+        "/locations/london/"
+      ]
+    ],
+    "images": [
+      [
+        430,
+        210
+      ],
+      [
+        430,
+        210
+      ],
+      [
+        430,
+        210
+      ]
+    ]
+  },
+  "s2_07": {
+    "heading": "Blog",
+    "links": [
+      [
+        "Tracking Wild Yeast",
+        "/blog/wild-yeast/"
+      ],
+      [
+        "Bread and Circuses",
+        "/blog/bread-circuses/"
+      ],
+      [
+        "The Great Icelandic Baking Show",
+        "/blog/icelandic-baking/"
+      ],
+      [
+        "The Joy of (Baking) Soda",
+        "/blog/joy-baking-soda/"
+      ],
+      [
+        "The Greatest Thing Since Sliced Bread",
+        "/blog/sliced-bread/"
+      ],
+      [
+        "Desserts with Benefits",
+        "/blog/desserts-benefits/"
+      ]
+    ],
+    "images": [
+      [
+        430,
+        254
+      ],
+      [
+        430,
+        254
+      ],
+      [
+        430,
+        254
+      ],
+      [
+        430,
+        254
+      ],
+      [
+        430,
+        254
+      ],
+      [
+        430,
+        254
+      ]
+    ]
+  },
+  "s2_08": {
+    "Breads": [
+      "Anadama",
+      "Anpan",
+      "Appam",
+      "Arepa"
+    ],
+    "Locations": [
+      "Hof",
+      "Reykjavik",
+      "Vik"
+    ],
+    "Blog": [
+      "Tracking Wild Yeast",
+      "Bread and Circuses",
+      "The Great Icelandic Baking Show",
+      "The Joy of (Baking) Soda",
+      "The Greatest Thing Since Sliced Bread",
+      "Desserts with Benefits"
+    ]
+  }
+}

@@ -1,0 +1,776 @@
+{
+  "_meta": {
+    "source": "legacy-start (8ffc78e) + .venv",
+    "python": "3.10",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "fixed_time": "2026-12-07T10:00:00",
+    "data": "load_initial_data (bakerydemo.json)"
+  },
+  "s1_01": {
+    "/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ]
+    ],
+    "/breads/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ]
+    ],
+    "/breads/anpan/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ]
+    ],
+    "/locations/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ]
+    ],
+    "/blog/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ]
+    ],
+    "/blog/wild-yeast/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ]
+    ],
+    "/gallery/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ]
+    ],
+    "/contact-us/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ]
+    ],
+    "/about/": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ]
+    ],
+    "/search/?q=bread": [
+      [
+        "The Wagtail Bakery",
+        "/"
+      ]
+    ]
+  },
+  "s1_02": {
+    "/": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "/breads/": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "/breads/anpan/": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "/locations/": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "/blog/": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "/blog/wild-yeast/": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "/gallery/": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "/contact-us/": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "/about/": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "/search/?q=bread": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ]
+  },
+  "s1_03": {
+    "/": {
+      "active": [],
+      "dropdowns": []
+    },
+    "/breads/": {
+      "active": [
+        "Breads"
+      ],
+      "dropdowns": []
+    },
+    "/breads/anpan/": {
+      "active": [
+        "Breads"
+      ],
+      "dropdowns": []
+    },
+    "/locations/": {
+      "active": [
+        "Locations"
+      ],
+      "dropdowns": []
+    },
+    "/blog/": {
+      "active": [
+        "Blog"
+      ],
+      "dropdowns": []
+    },
+    "/blog/wild-yeast/": {
+      "active": [
+        "Blog"
+      ],
+      "dropdowns": []
+    },
+    "/gallery/": {
+      "active": [
+        "Gallery"
+      ],
+      "dropdowns": []
+    },
+    "/contact-us/": {
+      "active": [
+        "Contact Us"
+      ],
+      "dropdowns": []
+    },
+    "/about/": {
+      "active": [
+        "About"
+      ],
+      "dropdowns": []
+    },
+    "/search/?q=bread": {
+      "active": [],
+      "dropdowns": []
+    }
+  },
+  "s1_04": {
+    "button": [
+      "Mobile menu",
+      "Toggle navigation"
+    ],
+    "opens_menu_links": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "scripts": [
+      [
+        "/static/js/jquery-1.12.4.min.js",
+        true,
+        false
+      ],
+      [
+        "/static/js/bootstrap.min.js",
+        true,
+        true
+      ]
+    ]
+  },
+  "s1_05": {
+    "form": [
+      "/search",
+      "get",
+      "q",
+      "Search the site"
+    ],
+    "redirects": [
+      [
+        "/search/?q=bread",
+        301
+      ]
+    ],
+    "final_heading": "Search results",
+    "searched": "You searched for “bread”"
+  },
+  "s1_06": {
+    "/": {
+      "text": null,
+      "links": []
+    },
+    "/breads/": {
+      "text": "Home Breads",
+      "links": [
+        [
+          "Home",
+          "/"
+        ]
+      ]
+    },
+    "/breads/anpan/": {
+      "text": "Home Breads Anpan",
+      "links": [
+        [
+          "Home",
+          "/"
+        ],
+        [
+          "Breads",
+          "/breads/"
+        ]
+      ]
+    },
+    "/blog/wild-yeast/": {
+      "text": "Home Blog Tracking Wild Yeast",
+      "links": [
+        [
+          "Home",
+          "/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ]
+      ]
+    },
+    "/locations/": {
+      "text": "Home Locations",
+      "links": [
+        [
+          "Home",
+          "/"
+        ]
+      ]
+    },
+    "/about/": {
+      "text": "Home About",
+      "links": [
+        [
+          "Home",
+          "/"
+        ]
+      ]
+    }
+  },
+  "s1_07": {
+    "links": [
+      [
+        "https://github.com/wagtail/wagtail"
+      ],
+      [
+        "https://twitter.com/wagtailcms"
+      ],
+      [
+        "https://wagtail.org/"
+      ]
+    ],
+    "text": "Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+    "icon_css": {
+      ".fa-github": true,
+      ".fa-twitter": true,
+      ".fa-link": true,
+      ".fa-home": true,
+      ".fa-circle": true
+    }
+  },
+  "s1_08": {
+    "/": [
+      "Wagtail demo bakery Home",
+      ""
+    ],
+    "/breads/": [
+      "Wagtail demo bakery Breads",
+      ""
+    ],
+    "/breads/anpan/": [
+      "Wagtail demo bakery Anpan",
+      ""
+    ],
+    "/locations/": [
+      "Wagtail demo bakery Locations",
+      ""
+    ],
+    "/blog/": [
+      "Wagtail demo bakery Wagtail Bakeries Blog",
+      ""
+    ],
+    "/blog/wild-yeast/": [
+      "Wagtail demo bakery Tracking Wild Yeast",
+      ""
+    ],
+    "/gallery/": [
+      "Wagtail demo bakery Gallery",
+      ""
+    ],
+    "/contact-us/": [
+      "Wagtail demo bakery Contact Us",
+      ""
+    ],
+    "/about/": [
+      "Wagtail demo bakery About",
+      ""
+    ],
+    "/search/?q=bread": [
+      "Wagtail demo bakery",
+      ""
+    ]
+  },
+  "s1_09": {
+    "redirects": [
+      [
+        "/blog/",
+        302
+      ]
+    ],
+    "first": "There are no blog posts tagged with \"xxx\"",
+    "second": null
+  },
+  "s1_10": {
+    "menu": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ]
+    ],
+    "home": [
+      "Learn more about Wagtail",
+      "",
+      "Anadama",
+      "",
+      "Appam",
+      "",
+      "Arepa",
+      "",
+      "Bagel",
+      "staple food",
+      "dough",
+      "flour",
+      "water",
+      "baking",
+      "agriculture",
+      "leavened",
+      "sourdough",
+      "",
+      "Hof",
+      "",
+      "Reykjavik",
+      "",
+      "Vik",
+      "Bread and Circuses",
+      "The Great Icelandic Baking Show",
+      "The Joy of (Baking) Soda",
+      "The Greatest Thing Since Sliced Bread",
+      "Desserts with Benefits"
+    ],
+    "breads": [
+      "Bolani Origin Afghanistan Type Flatbread",
+      "Black bread Origin Scandinavia Type Rye bread",
+      "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+      "Bazin Origin Libya Type Unleavened bread",
+      "Bammy Origin Jamaica Type Flatbread",
+      "Baguette Origin France Type Yeast bread",
+      "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+      "Arepa Origin South America (Northern) Type Cornbread",
+      "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+      "Anadama Origin United States (New England) Type Yeast bread",
+      "previous",
+      "next"
+    ],
+    "blog": [
+      "baking",
+      "dessert",
+      "fermentation",
+      "fire",
+      "grain",
+      "sandwich",
+      "soda",
+      "yeast",
+      "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+      "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+      "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+      "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+      "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins"
+    ],
+    "search_anpan": "Search results No results found",
+    "search_yeast": "Search results No results found",
+    "about_status": 404
+  },
+  "s1_11": {
+    "anonymous": {
+      "/": [],
+      "/breads/": [],
+      "/breads/anpan/": [],
+      "/locations/": [],
+      "/blog/": [],
+      "/blog/wild-yeast/": [],
+      "/gallery/": [],
+      "/contact-us/": [],
+      "/about/": [],
+      "/search/?q=bread": []
+    },
+    "editor": {
+      "/": [
+        "Add a child page",
+        "Edit this page",
+        "Go to Wagtail admin",
+        "Show in Explorer"
+      ],
+      "/breads/": [
+        "Add a child page",
+        "Edit this page",
+        "Go to Wagtail admin",
+        "Show in Explorer"
+      ],
+      "/breads/anpan/": [
+        "Add a child page",
+        "Edit this page",
+        "Go to Wagtail admin",
+        "Show in Explorer"
+      ],
+      "/locations/": [
+        "Add a child page",
+        "Edit this page",
+        "Go to Wagtail admin",
+        "Show in Explorer"
+      ],
+      "/blog/": [
+        "Add a child page",
+        "Edit this page",
+        "Go to Wagtail admin",
+        "Show in Explorer"
+      ],
+      "/blog/wild-yeast/": [
+        "Edit this page",
+        "Go to Wagtail admin",
+        "Show in Explorer"
+      ],
+      "/gallery/": [
+        "Edit this page",
+        "Go to Wagtail admin",
+        "Show in Explorer"
+      ],
+      "/contact-us/": [
+        "Add a child page",
+        "Edit this page",
+        "Go to Wagtail admin",
+        "Show in Explorer"
+      ],
+      "/about/": [
+        "Add a child page",
+        "Edit this page",
+        "Go to Wagtail admin",
+        "Show in Explorer"
+      ],
+      "/search/?q=bread": [
+        "Go to Wagtail admin"
+      ]
+    }
+  },
+  "s1_12": {
+    "/": [
+      "template-home-page"
+    ],
+    "/breads/": [
+      "template-breads-index-page"
+    ],
+    "/breads/anpan/": [
+      "template-bread-page"
+    ],
+    "/locations/": [
+      "template-locations-index-page"
+    ],
+    "/blog/": [
+      "template-blog-index-page"
+    ],
+    "/blog/wild-yeast/": [
+      "template-blog-page"
+    ],
+    "/gallery/": [
+      "template-gallery-page"
+    ],
+    "/contact-us/": [
+      "template-form-page"
+    ],
+    "/about/": [
+      "template-standard-page"
+    ],
+    "/search/?q=bread": [
+      "template-"
+    ],
+    "/locations/reykjavik/": [
+      "template-location-page"
+    ]
+  }
+}

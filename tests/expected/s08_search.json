@@ -1,0 +1,161 @@
+{
+  "_meta": {
+    "source": "legacy-start (8ffc78e) + .venv",
+    "python": "3.10",
+    "django": "4.0.10",
+    "wagtail": "2.16.3",
+    "fixed_time": "2026-12-07T10:00:00",
+    "data": "load_initial_data (bakerydemo.json)"
+  },
+  "s8_01": {
+    "bread": [
+      "Blog",
+      "Bread"
+    ],
+    "yeast": [
+      "Blog"
+    ],
+    "london": [],
+    "reykjavik": [
+      "Location:"
+    ],
+    "anpan": [
+      "Bread"
+    ]
+  },
+  "s8_02": {
+    "bread": [
+      [
+        "Blog post: Bread and Circuses",
+        "/blog/bread-circuses/"
+      ],
+      [
+        "Blog post: The Great Icelandic Baking Show",
+        "/blog/icelandic-baking/"
+      ],
+      [
+        "Blog post: The Greatest Thing Since Sliced Bread",
+        "/blog/sliced-bread/"
+      ],
+      [
+        "Blog post: The Joy of (Baking) Soda",
+        "/blog/joy-baking-soda/"
+      ],
+      [
+        "Bread Bagel",
+        "/breads/bagel/"
+      ],
+      [
+        "Bread Black bread",
+        "/breads/black-bread/"
+      ]
+    ],
+    "yeast": [
+      [
+        "Blog post: Tracking Wild Yeast",
+        "/blog/wild-yeast/"
+      ]
+    ],
+    "london": []
+  },
+  "s8_03": {
+    "?q=bread": "Wagtail demo bakery",
+    "?q=zzzz": "Wagtail demo bakery",
+    "": "Wagtail demo bakery"
+  },
+  "s8_04": {
+    "?q=bread": "You searched for “bread”",
+    "?q=yeast": "You searched for “yeast”",
+    "?q=zzzz": null
+  },
+  "s8_05": {
+    "bread": [
+      "Bread Bagel",
+      "Bread Black bread",
+      "Blog post: Bread and Circuses",
+      "Blog post: The Great Icelandic Baking Show",
+      "Blog post: The Joy of (Baking) Soda",
+      "Blog post: The Greatest Thing Since Sliced Bread"
+    ],
+    "yeast": [
+      "Blog post: Tracking Wild Yeast"
+    ],
+    "london": []
+  },
+  "s8_06": {
+    "?q=bread": {
+      "count": 10,
+      "first": "Bread Bagel"
+    },
+    "?q=bread&page=1": {
+      "count": 10,
+      "first": "Bread Bagel"
+    },
+    "?q=bread&page=2": {
+      "count": 6,
+      "first": "Bread Test bread 9"
+    },
+    "?q=bread&page=abc": {
+      "count": 10,
+      "first": "Bread Bagel"
+    },
+    "?q=bread&page=99": {
+      "count": 6,
+      "first": "Bread Test bread 9"
+    }
+  },
+  "s8_07": {
+    "page_links": [],
+    "page_2": [
+      "Bread Test bread 9",
+      "Bread Test bread 10",
+      "Blog post: Bread and Circuses",
+      "Blog post: The Great Icelandic Baking Show",
+      "Blog post: The Joy of (Baking) Soda",
+      "Blog post: The Greatest Thing Since Sliced Bread"
+    ]
+  },
+  "s8_08": {
+    "": "Search results You didn’t search for anything!",
+    "?q=": "Search results You didn’t search for anything!",
+    "?q=zzzz": "Search results No results found"
+  },
+  "s8_09": {
+    "bread": [
+      "/breads/bagel/",
+      "/breads/black-bread/",
+      "/blog/bread-circuses/",
+      "/blog/icelandic-baking/",
+      "/blog/joy-baking-soda/",
+      "/blog/sliced-bread/",
+      "/breads/bagel/",
+      "/breads/black-bread/",
+      "/blog/bread-circuses/",
+      "/blog/icelandic-baking/",
+      "/blog/joy-baking-soda/",
+      "/blog/sliced-bread/",
+      "/breads/bagel/",
+      "/breads/black-bread/",
+      "/blog/bread-circuses/",
+      "/blog/icelandic-baking/",
+      "/blog/joy-baking-soda/",
+      "/blog/sliced-bread/"
+    ],
+    "yeast": [
+      "/blog/wild-yeast/",
+      "/blog/wild-yeast/",
+      "/blog/wild-yeast/"
+    ],
+    "london": []
+  },
+  "s8_11": {
+    "before": 0,
+    "after_two_searches": 2,
+    "stored_queries": [
+      "bread",
+      "chocolate",
+      "circus",
+      "london"
+    ]
+  }
+}
